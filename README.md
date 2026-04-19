@@ -6,6 +6,8 @@ Enterprise-grade AI tool for code security analysis.
 
 Code Whisperer converts software repositories into Abstract Syntax Trees (ASTs), maps them to Property Graphs, traverses the graphs to find security vulnerabilities, and uses LLMs to generate precise code patches.
 
+This project implements the methodology described in the research paper ["Code Vulnerability Detection via LLMs"](https://arxiv.org/abs/2604.13114) (arXiv:2604.13114).
+
 ## Phase 1: Data Ingestion & Setup
 
 This phase implements the ingestion engine for code repositories.
@@ -224,6 +226,10 @@ patches = generate_patches(vulnerabilities)
 for patch in patches:
     print(patch)
 ```
+
+## References
+
+- [Code Vulnerability Detection via LLMs](https://arxiv.org/abs/2604.13114) - Research paper implementing the methodology used in this project.
 
 ### Next Phases
 
